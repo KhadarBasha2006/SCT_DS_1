@@ -1,0 +1,218 @@
+Country Name,Country Code,Population
+Aruba,ABW,107995.0
+Afghanistan,AFG,42647492.0
+Angola,AGO,37885849.0
+Albania,ALB,2377128.0
+Andorra,AND,81938.0
+United Arab Emirates,ARE,10986400.0
+Argentina,ARG,45696159.0
+Armenia,ARM,3033500.0
+American Samoa,ASM,46765.0
+Antigua and Barbuda,ATG,93772.0
+Australia,AUS,27196812.0
+Austria,AUT,9177982.0
+Azerbaijan,AZE,10202830.0
+Burundi,BDI,14047786.0
+Belgium,BEL,11858610.0
+Benin,BEN,14462724.0
+Burkina Faso,BFA,23548781.0
+Bangladesh,BGD,173562364.0
+Bulgaria,BGR,6441421.0
+Bahrain,BHR,1588670.0
+"Bahamas, The",BHS,401283.0
+Bosnia and Herzegovina,BIH,3164253.0
+Belarus,BLR,9132629.0
+Belize,BLZ,417072.0
+Bermuda,BMU,64636.0
+Bolivia,BOL,12413315.0
+Brazil,BRA,211998573.0
+Barbados,BRB,282467.0
+Brunei Darussalam,BRN,462721.0
+Bhutan,BTN,791524.0
+Botswana,BWA,2521139.0
+Central African Republic,CAF,5330690.0
+Canada,CAN,41288599.0
+Switzerland,CHE,9005582.0
+Channel Islands,CHI,168126.0
+Chile,CHL,19764771.0
+China,CHN,1408975000.0
+Cote d'Ivoire,CIV,31934230.0
+Cameroon,CMR,29123744.0
+"Congo, Dem. Rep.",COD,109276265.0
+"Congo, Rep.",COG,6332961.0
+Colombia,COL,52886363.0
+Comoros,COM,866628.0
+Cabo Verde,CPV,524877.0
+Costa Rica,CRI,5129910.0
+Cuba,CUB,10979783.0
+Curacao,CUW,155967.0
+Cayman Islands,CYM,74457.0
+Cyprus,CYP,1358282.0
+Czechia,CZE,10905028.0
+Germany,DEU,83516593.0
+Djibouti,DJI,1168722.0
+Dominica,DMA,66205.0
+Denmark,DNK,5976992.0
+Dominican Republic,DOM,11427557.0
+Algeria,DZA,46814308.0
+Ecuador,ECU,18135478.0
+"Egypt, Arab Rep.",EGY,116538258.0
+Eritrea,ERI,3535603.0
+Spain,ESP,48848840.0
+Estonia,EST,1372341.0
+Ethiopia,ETH,132059767.0
+Finland,FIN,5619911.0
+Fiji,FJI,928784.0
+France,FRA,68551653.0
+Faroe Islands,FRO,54681.0
+"Micronesia, Fed. Sts.",FSM,113160.0
+Gabon,GAB,2538952.0
+United Kingdom,GBR,69226000.0
+Georgia,GEO,3699557.0
+Ghana,GHA,34427414.0
+Gibraltar,GIB,39329.0
+Guinea,GIN,14754785.0
+"Gambia, The",GMB,2759988.0
+Guinea-Bissau,GNB,2201352.0
+Equatorial Guinea,GNQ,1892516.0
+Greece,GRC,10405134.0
+Grenada,GRD,117207.0
+Greenland,GRL,56836.0
+Guatemala,GTM,18406359.0
+Guam,GUM,167777.0
+Guyana,GUY,831087.0
+"Hong Kong SAR, China",HKG,7524100.0
+Honduras,HND,10825703.0
+Croatia,HRV,3866200.0
+Haiti,HTI,11772557.0
+Hungary,HUN,9562065.0
+Indonesia,IDN,283487931.0
+Isle of Man,IMN,84160.0
+India,IND,1450935791.0
+Ireland,IRL,5395790.0
+"Iran, Islamic Rep.",IRN,91567738.0
+Iraq,IRQ,46042015.0
+Iceland,ISL,386506.0
+Israel,ISR,9974400.0
+Italy,ITA,58952704.0
+Jamaica,JAM,2839175.0
+Jordan,JOR,11552876.0
+Japan,JPN,123975371.0
+Kazakhstan,KAZ,20592571.0
+Kenya,KEN,56432944.0
+Kyrgyz Republic,KGZ,7221868.0
+Cambodia,KHM,17638801.0
+Kiribati,KIR,134518.0
+St. Kitts and Nevis,KNA,46843.0
+"Korea, Rep.",KOR,51751065.0
+Kuwait,KWT,4897263.0
+Lao PDR,LAO,7769819.0
+Lebanon,LBN,5805962.0
+Liberia,LBR,5612817.0
+Libya,LBY,7381023.0
+St. Lucia,LCA,179744.0
+Liechtenstein,LIE,40450.0
+Sri Lanka,LKA,21916000.0
+Lesotho,LSO,2337423.0
+Lithuania,LTU,2888278.0
+Luxembourg,LUX,677012.0
+Latvia,LVA,1866124.0
+"Macao SAR, China",MAC,687000.0
+St. Martin (French part),MAF,26129.0
+Morocco,MAR,38081173.0
+Monaco,MCO,38631.0
+Moldova,MDA,2402306.0
+Madagascar,MDG,31964956.0
+Maldives,MDV,527799.0
+Mexico,MEX,130861007.0
+Marshall Islands,MHL,37548.0
+North Macedonia,MKD,1824359.0
+Mali,MLI,24478595.0
+Malta,MLT,568847.0
+Myanmar,MMR,54500091.0
+Montenegro,MNE,623525.0
+Mongolia,MNG,3524788.0
+Northern Mariana Islands,MNP,44278.0
+Mozambique,MOZ,34631766.0
+Mauritania,MRT,5169395.0
+Mauritius,MUS,1245779.0
+Malawi,MWI,21655286.0
+Malaysia,MYS,35557673.0
+Namibia,NAM,3030131.0
+New Caledonia,NCL,292639.0
+Niger,NER,27032412.0
+Nigeria,NGA,232679478.0
+Nicaragua,NIC,6916140.0
+Netherlands,NLD,17993485.0
+Norway,NOR,5572279.0
+Nepal,NPL,29651054.0
+Nauru,NRU,11947.0
+New Zealand,NZL,5287500.0
+Oman,OMN,5281538.0
+Pakistan,PAK,251269164.0
+Panama,PAN,4515577.0
+Peru,PER,34217848.0
+Philippines,PHL,115843670.0
+Palau,PLW,17695.0
+Papua New Guinea,PNG,10576502.0
+Poland,POL,36559233.0
+Puerto Rico (US),PRI,3203295.0
+"Korea, Dem. People's Rep.",PRK,26498823.0
+Portugal,PRT,10694681.0
+Paraguay,PRY,6929153.0
+West Bank and Gaza,PSE,5289152.0
+French Polynesia,PYF,281807.0
+Qatar,QAT,2857822.0
+Romania,ROU,19051804.0
+Russian Federation,RUS,143533851.0
+Rwanda,RWA,14256567.0
+Saudi Arabia,SAU,35300280.0
+Sudan,SDN,50448963.0
+Senegal,SEN,18501984.0
+Singapore,SGP,6036860.0
+Solomon Islands,SLB,819198.0
+Sierra Leone,SLE,8642022.0
+El Salvador,SLV,6338193.0
+San Marino,SMR,33977.0
+"Somalia, Fed. Rep.",SOM,19009151.0
+Serbia,SRB,6586476.0
+South Sudan,SSD,11943408.0
+Sao Tome and Principe,STP,235536.0
+Suriname,SUR,634431.0
+Slovak Republic,SVK,5422069.0
+Slovenia,SVN,2127400.0
+Sweden,SWE,10569709.0
+Eswatini,SWZ,1242822.0
+Sint Maarten (Dutch part),SXM,43350.0
+Seychelles,SYC,121354.0
+Syrian Arab Republic,SYR,24672760.0
+Turks and Caicos Islands,TCA,46535.0
+Chad,TCD,20299123.0
+Togo,TGO,9515236.0
+Thailand,THA,71668011.0
+Tajikistan,TJK,10590927.0
+Turkmenistan,TKM,7494498.0
+Timor-Leste,TLS,1400638.0
+Tonga,TON,104175.0
+Trinidad and Tobago,TTO,1368333.0
+Tunisia,TUN,12277109.0
+Turkiye,TUR,85518661.0
+Tuvalu,TUV,9646.0
+Tanzania,TZA,68560157.0
+Uganda,UGA,50015092.0
+Ukraine,UKR,37860221.0
+Uruguay,URY,3386588.0
+United States,USA,340110988.0
+Uzbekistan,UZB,36361859.0
+St. Vincent and the Grenadines,VCT,100616.0
+"Venezuela, RB",VEN,28405543.0
+British Virgin Islands,VGB,39471.0
+Virgin Islands (U.S.),VIR,104377.0
+Viet Nam,VNM,100987686.0
+Vanuatu,VUT,327777.0
+Samoa,WSM,218019.0
+Kosovo,XKX,1594353.0
+"Yemen, Rep.",YEM,40583164.0
+South Africa,ZAF,64007187.0
+Zambia,ZMB,21314956.0
+Zimbabwe,ZWE,16634373.0
